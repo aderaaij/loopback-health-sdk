@@ -7,7 +7,12 @@ package struct StateFile<State: Codable & Sendable>: Sendable {
     let url: URL
 
     package init(name: String, account: UUID, directory: URL? = nil) {
-        let folder = directory ?? URL.applicationSupportDirectory.appending(path: "LoopbackHealthSDK")
+        #if canImport(Darwin)
+        let support = URL.applicationSupportDirectory
+        #else
+        let support = FileManager.default.temporaryDirectory
+        #endif
+        let folder = directory ?? support.appending(path: "LoopbackHealthSDK")
         url = folder.appending(path: "\(name)-\(account.uuidString.lowercased()).json")
     }
 
@@ -25,10 +30,12 @@ package struct StateFile<State: Codable & Sendable>: Sendable {
         #else
         try data.write(to: url, options: .atomic)
         #endif
+        #if canImport(Darwin)
         var values = URLResourceValues()
         values.isExcludedFromBackup = true
         var file = url
         try? file.setResourceValues(values)
+        #endif
     }
 
     package func delete() {
