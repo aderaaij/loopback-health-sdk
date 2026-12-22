@@ -1,0 +1,359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06F47C2FEB10935A51DF91C1 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA7BA8D11987B9019CD6D6A /* SignInView.swift */; };
+		0AE8FB48251F09B1C016DF4E /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31A816B0620D66E103D96195 /* SampleData.swift */; };
+		1D67FE016C47BECA504BDFD8 /* LoopbackWorkouts in Frameworks */ = {isa = PBXBuildFile; productRef = CE7975E6058F3C3F388BDDE2 /* LoopbackWorkouts */; };
+		51C92D0987A9145647BEAFC3 /* LoopbackHealth in Frameworks */ = {isa = PBXBuildFile; productRef = 08A24E289039AFB935E99ED0 /* LoopbackHealth */; };
+		87201EDBA967048003353187 /* ExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675AC7AFAC42647F843B4D69 /* ExampleApp.swift */; };
+		9B208F633C0E20C6948D9A08 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EADDF53A467CC0B0E9EB0544 /* HomeView.swift */; };
+		B677341B2D84AEC99D1D03E0 /* LoopbackAPI in Frameworks */ = {isa = PBXBuildFile; productRef = 6744961018565B31FA2B9C5C /* LoopbackAPI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		31A816B0620D66E103D96195 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		3FC65107547F3A6D923079B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		675AC7AFAC42647F843B4D69 /* ExampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleApp.swift; sourceTree = "<group>"; };
+		6BB9AA74D95A536BA6300C50 /* LoopbackExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LoopbackExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABA7BA8D11987B9019CD6D6A /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		C14D7EBC8D7A8177E53CE017 /* LoopbackExample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LoopbackExample.entitlements; sourceTree = "<group>"; };
+		C284E1F275EFE1C91A17A2F4 /* loopback-health-sdk */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "loopback-health-sdk"; path = ..; sourceTree = SOURCE_ROOT; };
+		EADDF53A467CC0B0E9EB0544 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C840D2BF0C24A7DE5A217A08 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B677341B2D84AEC99D1D03E0 /* LoopbackAPI in Frameworks */,
+				51C92D0987A9145647BEAFC3 /* LoopbackHealth in Frameworks */,
+				1D67FE016C47BECA504BDFD8 /* LoopbackWorkouts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5449DFBA3D362D2943F9ACCB = {
+			isa = PBXGroup;
+			children = (
+				DB0896440160C9F4355A4874 /* LoopbackExample */,
+				A77BACEC170CE17FE43BB599 /* Packages */,
+				B184A623075225A71BE0A0A2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A77BACEC170CE17FE43BB599 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C284E1F275EFE1C91A17A2F4 /* loopback-health-sdk */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B184A623075225A71BE0A0A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6BB9AA74D95A536BA6300C50 /* LoopbackExample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DB0896440160C9F4355A4874 /* LoopbackExample */ = {
+			isa = PBXGroup;
+			children = (
+				675AC7AFAC42647F843B4D69 /* ExampleApp.swift */,
+				EADDF53A467CC0B0E9EB0544 /* HomeView.swift */,
+				3FC65107547F3A6D923079B0 /* Info.plist */,
+				C14D7EBC8D7A8177E53CE017 /* LoopbackExample.entitlements */,
+				31A816B0620D66E103D96195 /* SampleData.swift */,
+				ABA7BA8D11987B9019CD6D6A /* SignInView.swift */,
+			);
+			path = LoopbackExample;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B56BF0EB2FCE2C8D6377BAAE /* LoopbackExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07555BB6962F9D34798F28BE /* Build configuration list for PBXNativeTarget "LoopbackExample" */;
+			buildPhases = (
+				44849B29198B8A8B2E3151AA /* Sources */,
+				C840D2BF0C24A7DE5A217A08 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoopbackExample;
+			packageProductDependencies = (
+				6744961018565B31FA2B9C5C /* LoopbackAPI */,
+				08A24E289039AFB935E99ED0 /* LoopbackHealth */,
+				CE7975E6058F3C3F388BDDE2 /* LoopbackWorkouts */,
+			);
+			productName = LoopbackExample;
+			productReference = 6BB9AA74D95A536BA6300C50 /* LoopbackExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DF529650A9118EC36B755D70 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = D361DD8F34B3BF306C3040CE /* Build configuration list for PBXProject "LoopbackExample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5449DFBA3D362D2943F9ACCB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DE562B807A9B5FC24D08309E /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B184A623075225A71BE0A0A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B56BF0EB2FCE2C8D6377BAAE /* LoopbackExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		44849B29198B8A8B2E3151AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87201EDBA967048003353187 /* ExampleApp.swift in Sources */,
+				9B208F633C0E20C6948D9A08 /* HomeView.swift in Sources */,
+				0AE8FB48251F09B1C016DF4E /* SampleData.swift in Sources */,
+				06F47C2FEB10935A51DF91C1 /* SignInView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		831B67E95E87005302B54FEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LoopbackExample/LoopbackExample.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoopbackExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.example.loopback;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B0D08D0A1039CDAB279EA52C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LoopbackExample/LoopbackExample.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoopbackExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.example.loopback;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BB5DB1FC0DE80C6440854A0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F1AD41F2A8955A2C0619ADB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07555BB6962F9D34798F28BE /* Build configuration list for PBXNativeTarget "LoopbackExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				831B67E95E87005302B54FEA /* Debug */,
+				B0D08D0A1039CDAB279EA52C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D361DD8F34B3BF306C3040CE /* Build configuration list for PBXProject "LoopbackExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1AD41F2A8955A2C0619ADB3 /* Debug */,
+				BB5DB1FC0DE80C6440854A0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		DE562B807A9B5FC24D08309E /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		08A24E289039AFB935E99ED0 /* LoopbackHealth */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LoopbackHealth;
+		};
+		6744961018565B31FA2B9C5C /* LoopbackAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LoopbackAPI;
+		};
+		CE7975E6058F3C3F388BDDE2 /* LoopbackWorkouts */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LoopbackWorkouts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DF529650A9118EC36B755D70 /* Project object */;
+}

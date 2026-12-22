@@ -1,0 +1,45 @@
+# The project is made by XcodeGen: xcodegen generate --spec Example/project.yml
+name: LoopbackExample
+options:
+  bundleIdPrefix: dev.example
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  LoopbackHealthSDK:
+    path: ..
+targets:
+  LoopbackExample:
+    type: application
+    platform: iOS
+    sources: [LoopbackExample]
+    dependencies:
+      - package: LoopbackHealthSDK
+        products: [LoopbackAPI, LoopbackHealth, LoopbackWorkouts]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.example.loopback
+        SWIFT_VERSION: "6.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: LoopbackExample/Info.plist
+      properties:
+        CFBundleDisplayName: Loopback Example
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        NSHealthShareUsageDescription: Your workouts and the health data you choose are sent to your own Loopback Server.
+        NSHealthUpdateUsageDescription: Writes made-up workouts and health data, for trying out the app in the simulator.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    entitlements:
+      path: LoopbackExample/LoopbackExample.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+schemes:
+  LoopbackExample:
+    build:
+      targets:
+        LoopbackExample: all

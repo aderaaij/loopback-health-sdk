@@ -1,0 +1,55 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    name: iOS
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      DESTINATION: platform=iOS Simulator,name=iPhone 17,OS=latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test the package
+        run: xcodebuild test -scheme LoopbackHealthSDK-Package -destination "$DESTINATION" -derivedDataPath build -quiet
+      - name: Build the example
+        run: xcodebuild build -project Example/LoopbackExample.xcodeproj -scheme LoopbackExample -destination "$DESTINATION" -derivedDataPath build-example -quiet
+
+  server:
+    name: Against a Loopback Server
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container: swift:6.2
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+      loopback:
+        image: ghcr.io/aderaaij/loopback-training-server:0.1
+        env:
+          DATABASE_URL: postgresql+psycopg://postgres:postgres@postgres:5432/postgres
+          BOOTSTRAP_ADMIN_PASSWORD: only-for-this-run
+          BACKUP_ENABLED: "false"
+    env:
+      LOOPBACK_TEST_SERVER: http://loopback:8001
+      LOOPBACK_TEST_ADMIN: admin
+      LOOPBACK_TEST_PASSWORD: only-for-this-run
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test
+        run: swift test
