@@ -2,6 +2,9 @@ import Foundation
 import Synchronization
 import Testing
 @testable import LoopbackAPI
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 @Suite struct ClientTests {
     private func client(

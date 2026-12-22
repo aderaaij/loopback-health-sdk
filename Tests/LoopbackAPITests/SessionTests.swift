@@ -1,6 +1,9 @@
 import Foundation
 import Testing
 @testable import LoopbackAPI
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 @MainActor
 @Suite struct SessionTests {
