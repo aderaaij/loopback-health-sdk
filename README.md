@@ -113,8 +113,9 @@ let sync = HealthSync(client: client, account: account.id, matcher: watch.matche
 - The unit tests, on macOS and in the iOS 27 simulator.
 - The requests, against a Loopback Server 0.1.54 (`Tests/ServerContractTests`).
 - The example app in the iOS 27 simulator, with made-up Health data: signing in, sharing, sending a run, days, nights and meals, and starting over on an account that already had the run.
+- The example app on a real iPhone with real Health data: signing in and syncing.
 
-Not yet: a real iPhone with real Health data, delivery in the background, and scheduling on an Apple Watch, which the simulator refuses.
+Not yet: delivery in the background, and scheduling on an Apple Watch, which the simulator refuses.
 
 ## Contributing
 
